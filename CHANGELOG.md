@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 ### Fixed
 ### Security
+- Docker image: upgrade OS packages from the latest Amazon Linux 2023 release (`dnf --releasever=latest`); fixes 14 High CVEs in expat
 
 
 ## [0.15.0]
