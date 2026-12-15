@@ -17,7 +17,7 @@ variable "profile" {
 
 variable "cma_version" {
   type    = string
-  default = "v2.0.3"
+  default = "v2.0.6"
 }
 
 variable "app_name" {

@@ -25,6 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 ### Security
 - Docker image: upgrade OS packages from the latest Amazon Linux 2023 release (`dnf --releasever=latest`); fixes 14 High CVEs in expat
+- Lambda: Cumulus Message Adapter layer v2.0.3 → v2.0.6 (urllib3 1.26.16 → 2.7.0); fixes 4 of the Lambda's 6 High CVEs (2 left until a CMA release ships urllib3 2.8.0)
 
 
 ## [0.15.0]
