@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 ### Changed
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+
+## [0.15.2]
+
+### Added
+### Changed
 - Update java libraries: commons-lang3 3.22.0, commons-cli 1.11.0, cdm-core 5.11.0
 ### Deprecated
 ### Removed
