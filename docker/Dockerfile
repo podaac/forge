@@ -33,9 +33,10 @@ RUN rm -rf /cumulus-message-adapter/urllib3 /cumulus-message-adapter/urllib3-*.d
 # ---------------------------------------------------------------------------
 FROM amazoncorretto:21-al2023
 
-# AL2023 uses dnf
-RUN dnf -y update \
- && dnf -y install --setopt=install_weak_deps=False shadow-utils findutils python3.12 \
+# AL2023 uses dnf. The base image pins an older AL2023 release, so plain
+# `dnf update` misses newer fixes (e.g. expat): upgrade from the latest release.
+RUN dnf --releasever=latest -y upgrade \
+ && dnf --releasever=latest -y install --setopt=install_weak_deps=False shadow-utils findutils python3.12 \
  && dnf clean all
 
 # Make python3 resolve to Python 3.12 for shell/runtime use
